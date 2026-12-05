@@ -25,4 +25,4 @@
 Ready to take control of your network connections? 
 
 👉 **[Download the latest version from Releases](../../releases)**
-                                                 
+                                                  
